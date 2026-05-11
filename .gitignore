@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+dist/
+.env
+
+# local AI Models
+.cache/
+onnx/
+
+# os metadata files
+.DS_Store
+Thumbs.db
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
